@@ -1,0 +1,3 @@
+[submodule "submodules/com.unity.postprocessing"]
+	path = submodules/com.unity.postprocessing
+	url = https://github.com/Unity-Technologies/PostProcessing

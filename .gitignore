@@ -1,0 +1,10 @@
+# .NET stuff
+bin/
+obj/
+
+# IDEs
+.idea/
+*.DotSettings.user
+
+# Thunderstore publishing
+_ThunderstorePublish/

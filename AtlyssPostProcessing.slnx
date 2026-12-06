@@ -1,0 +1,5 @@
+<Solution>
+    <Project Path="AtlyssPostProcessing.Preloader/AtlyssPostProcessing.Preloader.csproj" />
+    <Project Path="AtlyssPostProcessing/AtlyssPostProcessing.csproj" />
+    <Project Path="AtlyssPostProcessing.Thunderstore/AtlyssPostProcessing.Thunderstore.csproj" />
+</Solution>

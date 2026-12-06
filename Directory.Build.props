@@ -1,0 +1,7 @@
+<Project>
+    <!-- Specify the path to ATLYSS's install folder here -->
+    <PropertyGroup>
+        <AtlyssPath>/home/alex/.local/share/Steam/steamapps/common/ATLYSS/</AtlyssPath>
+        <AtlyssManaged>$(AtlyssPath)/ATLYSS_Data/Managed/</AtlyssManaged>
+    </PropertyGroup>
+</Project>

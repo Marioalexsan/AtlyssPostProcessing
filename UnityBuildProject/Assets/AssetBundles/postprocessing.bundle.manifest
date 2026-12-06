@@ -1,0 +1,34 @@
+ManifestFileVersion: 0
+CRC: 1299169928
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9f5c5c4b312ef27e95dc335190e00059
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: d41690e76d534b9b8569411019f374bd
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9f5c5c4b312ef27e95dc335190e00059
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 72
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30f4b897495c7ad40b2d47143e02aaba, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: Unity.Postprocessing.Runtime
+  ClassName: UnityEngine.Rendering.PostProcessing.PostProcessResources/ComputeShaders
+- AssemblyName: Unity.Postprocessing.Runtime
+  ClassName: UnityEngine.Rendering.PostProcessing.PostProcessResources/SMAALuts
+- AssemblyName: Unity.Postprocessing.Runtime
+  ClassName: UnityEngine.Rendering.PostProcessing.PostProcessResources/Shaders
+Assets:
+- Packages/com.unity.postprocessing/PostProcessing/PostProcessResources.asset
+Dependencies: []

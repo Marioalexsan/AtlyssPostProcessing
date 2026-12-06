@@ -1,0 +1,39 @@
+[config]
+    schemaVersion = "0.0.1"
+
+[package]
+    namespace = "Marioalexsan"
+    name = "AtlyssPostProcessing"
+    versionNumber = "1.0.0"
+    description = "Provides Unity's Post Processing package with extra tweaks."
+    websiteUrl = "https://github.com/Marioalexsan/AtlyssPostProcessing"
+    containsNsfwContent = false
+
+[package.dependencies]
+    BepInEx-BepInExPack = "5.4.2100"
+
+[build]
+    icon = "icon.png"
+    readme = "README.md"
+    outdir = "../_ThunderstorePublish/AtlyssPostProcessing"
+    [[build.copy]]
+        source = "CHANGELOG.md"
+        target = "CHANGELOG.md"
+    [[build.copy]]
+        source = "bin/tsstaging/Marioalexsan.AtlyssPostProcessing.dll"
+        target = "BepInEx/plugins/Marioalexsan.AtlyssPostProcessing.dll"
+    [[build.copy]]
+        source = "bin/tsstaging/Marioalexsan.AtlyssPostProcessing.Preloader.dll"
+        target = "BepInEx/patchers/Marioalexsan.AtlyssPostProcessing.Preloader.dll"
+    [[build.copy]]
+        source = "bin/tsstaging/Unity.Postprocessing.Runtime.dll"
+        target = "BepInEx/plugins/Unity.Postprocessing.Runtime.dll"
+    [[build.copy]]
+        source = "bin/tsstaging/postprocessing.bundle"
+        target = "BepInEx/plugins/postprocessing.bundle"
+
+[publish]
+    repository = "https://thunderstore.io"
+    communities = [ "atlyss", ]
+    [publish.categories]
+        atlyss = [ "Mods", "Tools", ]

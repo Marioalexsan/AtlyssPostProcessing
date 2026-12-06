@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <ProjectReference Include="../AtlyssPostProcessing.Preloader/AtlyssPostProcessing.Preloader.csproj" />
+        <ProjectReference Include="../AtlyssPostProcessing/AtlyssPostProcessing.csproj" />
+    </ItemGroup>
+    
+    <Import Project="../DefaultThunderstoreConfig.props" />
+</Project>

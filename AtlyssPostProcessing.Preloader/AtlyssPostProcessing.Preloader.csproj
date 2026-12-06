@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Marioalexsan.AtlyssPostProcessing.Preloader</AssemblyName>
+        <RootNamespace>Marioalexsan.AtlyssPostProcessing.Preloader</RootNamespace>
+        <Product>AtlyssPostProcessing</Product>
+        <Version>1.0.0</Version>
+    </PropertyGroup>
+
+    <Import Project="../DefaultPluginConfig.props" />
+    
+    <ItemGroup>
+        <PackageReference Include="BepInEx.BaseLib" Version="5.4.*" Publicize="true" />
+    </ItemGroup>
+</Project>
