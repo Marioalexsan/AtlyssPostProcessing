@@ -4,7 +4,7 @@
 [package]
     namespace = "Marioalexsan"
     name = "AtlyssPostProcessing"
-    versionNumber = "1.0.0"
+    versionNumber = "1.0.1"
     description = "Provides Unity's Post Processing package with extra tweaks."
     websiteUrl = "https://github.com/Marioalexsan/AtlyssPostProcessing"
     containsNsfwContent = false
@@ -12,6 +12,7 @@
 [package.dependencies]
     BepInEx-BepInExPack = "5.4.2100"
     Nessie-EasySettings = "1.3.0"
+    AtlyssModding-FixPluginTypesSerialization = "1.1.3"
 
 [build]
     icon = "icon.png"
